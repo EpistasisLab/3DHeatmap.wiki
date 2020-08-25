@@ -10,6 +10,8 @@ We're using this because it supports VRTK 3.3.
 ### Version 3.3
 This is the OLD version of VRTK and is no longer maintained. The newer one is VRTK 4, but it's still (as of early 2020 at least) hard to use and missing functionality like UI interaction and tooltips. So for now we've been using 3.3.
 
+VRTK 3.3 only runs on SteamVR SDK 1.23, and not on the current SteamVR 2, so we won't be using it going forward.
+
 This is used to provide
   - menu/UI interaction via pointer from the controller
   - tooltips that show functionality of the buttons
@@ -33,3 +35,10 @@ This looks like the future for all integrating all VR systems with Unity, but is
 From what I understand, the newest Oculus SDK for Unity supports OpenXR. But I don't know how input mapping/interaction works.
 ### SteamVR
 Unity/Valve support for OpenXR in unity is in beta, but I believe it's functional for rendering to headsets and getting pose state. But I believe input/interaction is still handled thru unity XR Interaction System (is that the right name?).
+### Specific functionality
+How do we get the UI interaction and tooltips that VRTK 3.3 is providing? VRTK 3.3 won't be usable after we update the various SDKs.
+
+Which tools have what we need and will work with the SDKs we choose?
+* VRTK 4?
+* Unity XR Interaction Toolkit?
+* OpenXR?
