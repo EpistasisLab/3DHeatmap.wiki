@@ -1,6 +1,6 @@
 Notes on the VR needs of the project and the ever-changing world of VR plugins and SDK's.
 
-#Current VR state (8/25/20 commit 8fe92937a9ef7)
+# Current VR state (8/25/20 commit 8fe92937a9ef7)
 
 ##SteamVR SDK 1.23
 This is the old one. Must be downloaded from old releases in the SteamVR Unity SDK github project.
