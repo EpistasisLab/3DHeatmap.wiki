@@ -42,3 +42,4 @@ Which tools have what we need and will work with the SDKs we choose?
 * VRTK 4?
 * Unity XR Interaction Toolkit?
 * OpenXR?
+* Might need to copy the code for UI interaction and tooltips from VRTK 3.3 and make our own versions.
