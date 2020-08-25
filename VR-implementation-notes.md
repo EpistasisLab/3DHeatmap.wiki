@@ -13,9 +13,10 @@ This is the OLD version of VRTK and is no longer maintained. The newer one is VR
 VRTK 3.3 only runs on SteamVR SDK 1.23, and not on the current SteamVR 2, so we won't be using it going forward.
 
 This is used to provide
-  - menu/UI interaction via pointer from the controller
-  - tooltips that show functionality of the buttons
-  - some wrapper functionality for basic controller interaction. See VRManager object | [Left|Right]Controller -> VRControllerEventHandler
+* menu/UI interaction via pointer from the controller
+* tooltips that show functionality of the buttons
+* some wrapper functionality for basic controller interaction. See VRManager object | [Left|Right]Controller -> VRControllerEventHandler
+* some wrapper functionality for getting things like play-area position and headset position
 
 It provides wrapper functionality for different SDKs, for example the Oculus (OVR) sdk can be added to the project under the VRTK_SDKManager object. This was done already but the tooltip functionality wasn't working for the oculus touch controllers and I couldn't get it debugged, so I disabled the 'Oculus' object under VRTK_SDKSetups. This means that the VRTK manager won't use it when it detects an Oculus at startup, and will fall back to using the SteamVR SDK that will handle the Oculus.
 
