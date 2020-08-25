@@ -1,3 +1,3 @@
 Welcome to the 3DHeatmap wiki!
 
-Test page
+This wiki will be mainly for development notes with collaborators.
