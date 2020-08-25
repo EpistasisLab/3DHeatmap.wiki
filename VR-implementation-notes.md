@@ -24,7 +24,7 @@ This is not the newer one that supports OpenXR, it was added some time ago.
 ## Controller input mapping
 Is currently handed via the VRTK 3.3 VRTK_ControllerEvents, whose events are handled by this project's wrapper VRControllerEventHandler, which maps input to the code VRManager. Going forward, we'll want to use and update this wrapper to work with whatever VR SDK and input system we use, so that the code in VRManager can remain the same regardless of VR SDK. We may need different wrappers for different input systems, if OpenXR is not yet a viable option.
 
-#Moving forward
+# Moving forward
 The key question is what set of VR SDKs to use going forward and to get things ported to Quest.
 
 ## OpenXR
