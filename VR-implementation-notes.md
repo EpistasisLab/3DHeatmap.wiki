@@ -1,2 +1,35 @@
 Notes on the VR needs of the project and the ever-changing world of VR plugins and SDK's.
 
+#Current VR state (8/25/20 commit 8fe92937a9ef7)
+
+##SteamVR SDK 1.23
+This is the old one. Must be downloaded from old releases in the SteamVR Unity SDK github project.
+We're using this because it supports VRTK 3.3.
+
+##VRTK
+###Version 3.3
+This is the OLD version of VRTK and is no longer maintained. The newer one is VRTK 4, but it's still (as of early 2020 at least) hard to use and missing functionality like UI interaction and tooltips. So for now we've been using 3.3.
+
+This is used to provide
+  - menu/UI interaction via pointer from the controller
+  - tooltips that show functionality of the buttons
+  - some wrapper functionality for basic controller interaction. See VRManager object | [Left|Right]Controller -> VRControllerEventHandler
+
+It provides wrapper functionality for different SDKs, for example the Oculus (OVR) sdk can be added to the project under the VRTK_SDKManager object. This was done already but the tooltip functionality wasn't working for the oculus touch controllers and I couldn't get it debugged, so I disabled the 'Oculus' object under VRTK_SDKSetups. This means that the VRTK manager won't use it when it detects an Oculus at startup, and will fall back to using the SteamVR SDK that will handle the Oculus.
+
+##Oculus SDK
+This has been added to the project, but disabled - see above under VRTK 3.3.
+This is not the newer one that supports OpenXR, it was added some time ago.
+
+##Controller input mapping
+Is currently handed via the VRTK 3.3 VRTK_ControllerEvents, whose events are handled by this project's wrapper VRControllerEventHandler, which maps input to the code VRManager. Going forward, we'll want to use and update this wrapper to work with whatever VR SDK and input system we use, so that the code in VRManager can remain the same regardless of VR SDK. We may need different wrappers for different input systems, if OpenXR is not yet a viable option.
+
+#Moving forward
+The key question is what set of VR SDKs to use going forward and to get things ported to Quest.
+
+##OpenXR
+This looks like the future for all integrating all VR systems with Unity, but is not 100% developed and supported yet.
+###Oculus Rift and Quest
+From what I understand, the newest Oculus SDK for Unity supports OpenXR. But I don't know how input mapping/interaction works.
+###SteamVR
+Unity/Valve support for OpenXR in unity is in beta, but I believe it's functional for rendering to headsets and getting pose state. But I believe input/interaction is still handled thru unity XR Interaction System (is that the right name?).
