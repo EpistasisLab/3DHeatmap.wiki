@@ -34,6 +34,11 @@ The key question is what set of VR SDKs to use going forward and to get things p
 This looks like the future for all integrating all VR systems with Unity, but is not 100% developed and supported yet.
 ### Oculus Rift and Quest
 From what I understand, the newest Oculus SDK for Unity supports OpenXR. But I don't know how input mapping/interaction works.
+
+#### Quest and VRTK 4 (ie not 3.3)
+Here's a somewhat recent tutorial
+https://medium.com/@handspringer/build-a-vr-game-with-vrtk-for-the-oculus-quest-part-1-9cf9f767f109
+
 ### SteamVR
 Unity/Valve support for OpenXR in unity is in beta, but I believe it's functional for rendering to headsets and getting pose state. But I believe input/interaction is still handled thru unity XR Interaction System (is that the right name?).
 ### Specific functionality
@@ -44,3 +49,4 @@ Which tools have what we need and will work with the SDKs we choose?
 * Unity XR Interaction Toolkit?
 * OpenXR?
 * Might need to copy the code for UI interaction and tooltips from VRTK 3.3 and make our own versions.
+
