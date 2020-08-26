@@ -32,6 +32,10 @@ The key question is what set of VR SDKs to use going forward and to get things p
 
 ## OpenXR
 This looks like the future for all integrating all VR systems with Unity, but is not 100% developed and supported yet.
+
+Michael Dardour comments
+> Ive been using the beta in this github: https://github.com/ValveSoftware/steamvr_unity_plugin. When I first started using it, it requested I worked off Unity Version 2020.1 however now I believe it says it works on the latest 2019 version. I'll admit their documentation is a little lacking, but their quickstart guide is a little helpful. Setting the SteamVR Input is mandatory especially if you want to try out the interactions example that they provide. I'd recommend using the interactions scene to try and get by. The subfolder for the Interactions test scene should be Assets/SteamVR/InteractionSystem/Sample. If you are getting alot of purple artifacts then I'd suggest restarting with a fresh project, I think those are caused by the pipeline but I am not 100% sure on that.
+
 ### Oculus Rift and Quest
 From what I understand, the newest Oculus SDK for Unity supports OpenXR. But I don't know how input mapping/interaction works.
 
